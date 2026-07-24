@@ -46,8 +46,7 @@ python ExpenseTracker.py
 ## 📂 Project Structure
 ```text
 Expense-Tracker/
-│
-─── ExpenseTracker.py
+└── To-Do.pyExpenseTracker.py
 ```
 
 ## 👨‍💻 Author
