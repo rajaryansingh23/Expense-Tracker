@@ -47,8 +47,7 @@ python ExpenseTracker.py
 ```text
 Expense-Tracker/
 │
-├── ExpenseTracker.py
-└── README.md
+─── ExpenseTracker.py
 ```
 
 ## 👨‍💻 Author
